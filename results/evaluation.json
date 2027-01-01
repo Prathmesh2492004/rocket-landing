@@ -1,0 +1,660 @@
+{
+  "network": "runs\\wind\\best.npz",
+  "results": {
+    "Standard wind": {
+      "Network": {
+        "flights": 2000,
+        "landed": 1940,
+        "success": 0.97,
+        "interval": [
+          0.9615756572620492,
+          0.9766222521934685
+        ],
+        "touchdown_speed": {
+          "median": 1.2355638784920484,
+          "p95": 1.774470481611121
+        },
+        "tilt_deg": {
+          "median": 1.068772898549075,
+          "p95": 2.4873247237998535
+        },
+        "off_centre": {
+          "median": 3.098386152036408,
+          "p95": 7.118491178602265
+        },
+        "fuel_used_mean": 2162.275979579053,
+        "flight_seconds_mean": 20.327912371134023,
+        "failures": {
+          "too_fast_down": 1,
+          "sliding": 38,
+          "leaning": 4,
+          "still_turning": 0,
+          "missed_pad": 28,
+          "no_fuel": 1,
+          "lost": 0
+        }
+      },
+      "Hand-written": {
+        "flights": 2000,
+        "landed": 1998,
+        "success": 0.999,
+        "interval": [
+          0.9963609898107715,
+          0.9997257268239166
+        ],
+        "touchdown_speed": {
+          "median": 0.39152326275550176,
+          "p95": 0.7013866091372284
+        },
+        "tilt_deg": {
+          "median": 0.38960888218029244,
+          "p95": 1.3903668687069979
+        },
+        "off_centre": {
+          "median": 0.31742556913537534,
+          "p95": 2.0040498814505963
+        },
+        "fuel_used_mean": 2707.963209661536,
+        "flight_seconds_mean": 26.817017017017022,
+        "failures": {
+          "too_fast_down": 0,
+          "sliding": 2,
+          "leaning": 0,
+          "still_turning": 0,
+          "missed_pad": 0,
+          "no_fuel": 0,
+          "lost": 0
+        }
+      },
+      "Network, before": {
+        "flights": 2000,
+        "landed": 1933,
+        "success": 0.9665,
+        "interval": [
+          0.9576764912822385,
+          0.9735348379964831
+        ],
+        "touchdown_speed": {
+          "median": 1.2175242174405705,
+          "p95": 1.6538861690802955
+        },
+        "tilt_deg": {
+          "median": 1.3076361001433923,
+          "p95": 2.8348996255823784
+        },
+        "off_centre": {
+          "median": 1.623040288431538,
+          "p95": 6.16639163747653
+        },
+        "fuel_used_mean": 2001.7964605676657,
+        "flight_seconds_mean": 18.42284014485256,
+        "failures": {
+          "too_fast_down": 4,
+          "sliding": 52,
+          "leaning": 15,
+          "still_turning": 0,
+          "missed_pad": 10,
+          "no_fuel": 4,
+          "lost": 0
+        }
+      },
+      "Hand-written, before": {
+        "flights": 2000,
+        "landed": 1993,
+        "success": 0.9965,
+        "interval": [
+          0.992792712268253,
+          0.9983035899544378
+        ],
+        "touchdown_speed": {
+          "median": 0.3073099992381185,
+          "p95": 0.501458255126775
+        },
+        "tilt_deg": {
+          "median": 0.3252195350731437,
+          "p95": 1.2745648098698799
+        },
+        "off_centre": {
+          "median": 0.7815296592149563,
+          "p95": 3.062378483721044
+        },
+        "fuel_used_mean": 2736.3255587237772,
+        "flight_seconds_mean": 27.01889111891621,
+        "failures": {
+          "too_fast_down": 1,
+          "sliding": 2,
+          "leaning": 0,
+          "still_turning": 0,
+          "missed_pad": 0,
+          "no_fuel": 5,
+          "lost": 0
+        }
+      },
+      "fuel_saved_by_network_when_both_land": 552.8772024423832
+    },
+    "1.5x wind (hardest trained)": {
+      "Network": {
+        "flights": 2000,
+        "landed": 1934,
+        "success": 0.967,
+        "interval": [
+          0.9582320514487254,
+          0.9739773607123955
+        ],
+        "touchdown_speed": {
+          "median": 1.243487200372351,
+          "p95": 1.7490883588152715
+        },
+        "tilt_deg": {
+          "median": 0.8950889037379828,
+          "p95": 2.4351567107905083
+        },
+        "off_centre": {
+          "median": 3.5314745611692726,
+          "p95": 7.562647865792016
+        },
+        "fuel_used_mean": 2233.208386428911,
+        "flight_seconds_mean": 21.221897621509825,
+        "failures": {
+          "too_fast_down": 10,
+          "sliding": 35,
+          "leaning": 11,
+          "still_turning": 1,
+          "missed_pad": 31,
+          "no_fuel": 9,
+          "lost": 0
+        }
+      },
+      "Hand-written": {
+        "flights": 2000,
+        "landed": 1992,
+        "success": 0.996,
+        "interval": [
+          0.9921264415501131,
+          0.9979717777901781
+        ],
+        "touchdown_speed": {
+          "median": 0.40094496287904424,
+          "p95": 0.7381407929300677
+        },
+        "tilt_deg": {
+          "median": 0.7568928780469728,
+          "p95": 2.769147927829345
+        },
+        "off_centre": {
+          "median": 0.5015768211172705,
+          "p95": 2.2947386475397655
+        },
+        "fuel_used_mean": 2710.493525223896,
+        "flight_seconds_mean": 26.901857429718877,
+        "failures": {
+          "too_fast_down": 0,
+          "sliding": 7,
+          "leaning": 0,
+          "still_turning": 0,
+          "missed_pad": 0,
+          "no_fuel": 1,
+          "lost": 0
+        }
+      },
+      "Network, before": {
+        "flights": 2000,
+        "landed": 1737,
+        "success": 0.8685,
+        "interval": [
+          0.8529797387932422,
+          0.8826073455351798
+        ],
+        "touchdown_speed": {
+          "median": 1.2050252710884628,
+          "p95": 7.500291233919062
+        },
+        "tilt_deg": {
+          "median": 1.1554132235415473,
+          "p95": 3.108885511079208
+        },
+        "off_centre": {
+          "median": 3.281516008987902,
+          "p95": 11.070196605703758
+        },
+        "fuel_used_mean": 2071.41344701042,
+        "flight_seconds_mean": 19.260132412204953,
+        "failures": {
+          "too_fast_down": 109,
+          "sliding": 58,
+          "leaning": 16,
+          "still_turning": 2,
+          "missed_pad": 152,
+          "no_fuel": 106,
+          "lost": 0
+        }
+      },
+      "Hand-written, before": {
+        "flights": 2000,
+        "landed": 1968,
+        "success": 0.984,
+        "interval": [
+          0.9775003945279921,
+          0.9886438356347114
+        ],
+        "touchdown_speed": {
+          "median": 0.3383531496020551,
+          "p95": 0.883154678724354
+        },
+        "tilt_deg": {
+          "median": 0.6316298495136219,
+          "p95": 2.5933858675255244
+        },
+        "off_centre": {
+          "median": 2.0415151283818576,
+          "p95": 8.101512219396287
+        },
+        "fuel_used_mean": 2731.4716334414006,
+        "flight_seconds_mean": 26.993343495934962,
+        "failures": {
+          "too_fast_down": 1,
+          "sliding": 21,
+          "leaning": 2,
+          "still_turning": 0,
+          "missed_pad": 19,
+          "no_fuel": 2,
+          "lost": 0
+        }
+      },
+      "fuel_saved_by_network_when_both_land": 482.53464081230527
+    },
+    "2x wind (beyond training)": {
+      "Network": {
+        "flights": 2000,
+        "landed": 1711,
+        "success": 0.8555,
+        "interval": [
+          0.8394087895221819,
+          0.8702281398638535
+        ],
+        "touchdown_speed": {
+          "median": 1.2471071743664246,
+          "p95": 2.211766803171911
+        },
+        "tilt_deg": {
+          "median": 1.1710335591633374,
+          "p95": 4.39160616538217
+        },
+        "off_centre": {
+          "median": 4.074329485397322,
+          "p95": 13.71145567733589
+        },
+        "fuel_used_mean": 2291.2148412327415,
+        "flight_seconds_mean": 21.90035067212157,
+        "failures": {
+          "too_fast_down": 90,
+          "sliding": 77,
+          "leaning": 49,
+          "still_turning": 0,
+          "missed_pad": 229,
+          "no_fuel": 90,
+          "lost": 2
+        }
+      },
+      "Hand-written": {
+        "flights": 2000,
+        "landed": 1889,
+        "success": 0.9445,
+        "interval": [
+          0.9335869764568508,
+          0.9537087059962933
+        ],
+        "touchdown_speed": {
+          "median": 0.42018905664229905,
+          "p95": 0.9374978869707083
+        },
+        "tilt_deg": {
+          "median": 1.2164164963276494,
+          "p95": 4.712870534945908
+        },
+        "off_centre": {
+          "median": 0.7565444139348246,
+          "p95": 3.281364566230143
+        },
+        "fuel_used_mean": 2730.630702203218,
+        "flight_seconds_mean": 27.20497617787189,
+        "failures": {
+          "too_fast_down": 3,
+          "sliding": 25,
+          "leaning": 81,
+          "still_turning": 0,
+          "missed_pad": 4,
+          "no_fuel": 6,
+          "lost": 0
+        }
+      },
+      "Network, before": {
+        "flights": 2000,
+        "landed": 1330,
+        "success": 0.665,
+        "interval": [
+          0.6440151987632389,
+          0.685352152428592
+        ],
+        "touchdown_speed": {
+          "median": 1.2953620213666492,
+          "p95": 16.93564807606952
+        },
+        "tilt_deg": {
+          "median": 1.437905325201326,
+          "p95": 4.8737283282200545
+        },
+        "off_centre": {
+          "median": 5.408845349150775,
+          "p95": 26.13049509663565
+        },
+        "fuel_used_mean": 2074.96879068007,
+        "flight_seconds_mean": 19.253947368421052,
+        "failures": {
+          "too_fast_down": 336,
+          "sliding": 137,
+          "leaning": 93,
+          "still_turning": 5,
+          "missed_pad": 576,
+          "no_fuel": 333,
+          "lost": 1
+        }
+      },
+      "Hand-written, before": {
+        "flights": 2000,
+        "landed": 1527,
+        "success": 0.7635,
+        "interval": [
+          0.7443823491166087,
+          0.7816073299079208
+        ],
+        "touchdown_speed": {
+          "median": 0.4128117920952519,
+          "p95": 2.0643894137827923
+        },
+        "tilt_deg": {
+          "median": 1.031982503466317,
+          "p95": 4.657270706882729
+        },
+        "off_centre": {
+          "median": 3.847457411844844,
+          "p95": 16.494748327711715
+        },
+        "fuel_used_mean": 2745.858601952105,
+        "flight_seconds_mean": 27.127308447937136,
+        "failures": {
+          "too_fast_down": 6,
+          "sliding": 169,
+          "leaning": 71,
+          "still_turning": 0,
+          "missed_pad": 453,
+          "no_fuel": 8,
+          "lost": 0
+        }
+      },
+      "fuel_saved_by_network_when_both_land": 447.9534715189696
+    },
+    "2.5x wind (beyond training)": {
+      "Network": {
+        "flights": 2000,
+        "landed": 1393,
+        "success": 0.6965,
+        "interval": [
+          0.675988811250571,
+          0.7162577615324275
+        ],
+        "touchdown_speed": {
+          "median": 1.2873416385162904,
+          "p95": 23.71916308799365
+        },
+        "tilt_deg": {
+          "median": 1.6170345548261902,
+          "p95": 7.698893260271488
+        },
+        "off_centre": {
+          "median": 5.044472623564593,
+          "p95": 34.840249141882225
+        },
+        "fuel_used_mean": 2252.296583198079,
+        "flight_seconds_mean": 21.477099784637474,
+        "failures": {
+          "too_fast_down": 345,
+          "sliding": 244,
+          "leaning": 319,
+          "still_turning": 10,
+          "missed_pad": 557,
+          "no_fuel": 346,
+          "lost": 4
+        }
+      },
+      "Hand-written": {
+        "flights": 2000,
+        "landed": 1605,
+        "success": 0.8025,
+        "interval": [
+          0.7844791007869578,
+          0.8193610430647318
+        ],
+        "touchdown_speed": {
+          "median": 0.4552919888080921,
+          "p95": 2.3811945542341855
+        },
+        "tilt_deg": {
+          "median": 1.6885600554768523,
+          "p95": 7.5215376926340625
+        },
+        "off_centre": {
+          "median": 1.0477341816630639,
+          "p95": 7.081890630666333
+        },
+        "fuel_used_mean": 2730.4497103416684,
+        "flight_seconds_mean": 27.254548286604365,
+        "failures": {
+          "too_fast_down": 56,
+          "sliding": 114,
+          "leaning": 313,
+          "still_turning": 1,
+          "missed_pad": 66,
+          "no_fuel": 60,
+          "lost": 0
+        }
+      },
+      "Network, before": {
+        "flights": 2000,
+        "landed": 1108,
+        "success": 0.554,
+        "interval": [
+          0.5321318299484297,
+          0.575661121350715
+        ],
+        "touchdown_speed": {
+          "median": 1.3744871226788515,
+          "p95": 38.50025996544231
+        },
+        "tilt_deg": {
+          "median": 1.775616034729521,
+          "p95": 10.624676559655388
+        },
+        "off_centre": {
+          "median": 6.98138114508518,
+          "p95": 76.21550215026807
+        },
+        "fuel_used_mean": 2055.757755094288,
+        "flight_seconds_mean": 19.01746389891697,
+        "failures": {
+          "too_fast_down": 505,
+          "sliding": 344,
+          "leaning": 333,
+          "still_turning": 9,
+          "missed_pad": 804,
+          "no_fuel": 500,
+          "lost": 10
+        }
+      },
+      "Hand-written, before": {
+        "flights": 2000,
+        "landed": 1244,
+        "success": 0.622,
+        "interval": [
+          0.6005340668731788,
+          0.6429981564322961
+        ],
+        "touchdown_speed": {
+          "median": 0.5486699281322126,
+          "p95": 6.679359122597011
+        },
+        "tilt_deg": {
+          "median": 1.4103774030302847,
+          "p95": 7.700721853584365
+        },
+        "off_centre": {
+          "median": 5.570430161689921,
+          "p95": 38.27760580894972
+        },
+        "fuel_used_mean": 2736.15646192851,
+        "flight_seconds_mean": 27.01752411575563,
+        "failures": {
+          "too_fast_down": 58,
+          "sliding": 423,
+          "leaning": 287,
+          "still_turning": 2,
+          "missed_pad": 741,
+          "no_fuel": 60,
+          "lost": 0
+        }
+      },
+      "fuel_saved_by_network_when_both_land": 473.41816586032667
+    },
+    "3x harder push (beyond training)": {
+      "Network": {
+        "flights": 2000,
+        "landed": 1637,
+        "success": 0.8185,
+        "interval": [
+          0.8010022576123582,
+          0.8347765384761151
+        ],
+        "touchdown_speed": {
+          "median": 1.350790521609552,
+          "p95": 6.676319666470788
+        },
+        "tilt_deg": {
+          "median": 1.2772994507876363,
+          "p95": 4.176787444348207
+        },
+        "off_centre": {
+          "median": 4.01246362455109,
+          "p95": 12.890939169294676
+        },
+        "fuel_used_mean": 2342.8799275952097,
+        "flight_seconds_mean": 22.21814294441051,
+        "failures": {
+          "too_fast_down": 91,
+          "sliding": 296,
+          "leaning": 76,
+          "still_turning": 43,
+          "missed_pad": 168,
+          "no_fuel": 44,
+          "lost": 8
+        }
+      },
+      "Hand-written": {
+        "flights": 2000,
+        "landed": 1683,
+        "success": 0.8415,
+        "interval": [
+          0.8248412592741987,
+          0.856849349404651
+        ],
+        "touchdown_speed": {
+          "median": 0.43036837035280073,
+          "p95": 4.16803620001511
+        },
+        "tilt_deg": {
+          "median": 0.6001638217483696,
+          "p95": 3.9084477232178063
+        },
+        "off_centre": {
+          "median": 0.5186809406816598,
+          "p95": 13.093798805647683
+        },
+        "fuel_used_mean": 2748.5451721548006,
+        "flight_seconds_mean": 27.01678550207962,
+        "failures": {
+          "too_fast_down": 17,
+          "sliding": 298,
+          "leaning": 71,
+          "still_turning": 20,
+          "missed_pad": 139,
+          "no_fuel": 6,
+          "lost": 1
+        }
+      },
+      "Network, before": {
+        "flights": 2000,
+        "landed": 1604,
+        "success": 0.802,
+        "interval": [
+          0.7839634873530713,
+          0.8188785736162191
+        ],
+        "touchdown_speed": {
+          "median": 1.3167916278128113,
+          "p95": 17.249732047870243
+        },
+        "tilt_deg": {
+          "median": 1.5269577007691888,
+          "p95": 25.509202665603077
+        },
+        "off_centre": {
+          "median": 2.2893113192823398,
+          "p95": 18.25555879566917
+        },
+        "fuel_used_mean": 2163.2345161512826,
+        "flight_seconds_mean": 20.076807980049878,
+        "failures": {
+          "too_fast_down": 204,
+          "sliding": 296,
+          "leaning": 193,
+          "still_turning": 110,
+          "missed_pad": 164,
+          "no_fuel": 71,
+          "lost": 22
+        }
+      },
+      "Hand-written, before": {
+        "flights": 2000,
+        "landed": 1772,
+        "success": 0.886,
+        "interval": [
+          0.8713249950437665,
+          0.8991949901686376
+        ],
+        "touchdown_speed": {
+          "median": 0.3379421518427854,
+          "p95": 3.972059442668737
+        },
+        "tilt_deg": {
+          "median": 0.5209647846794448,
+          "p95": 5.047793765868535
+        },
+        "off_centre": {
+          "median": 1.2627122631502943,
+          "p95": 6.703427793703061
+        },
+        "fuel_used_mean": 2781.348793904222,
+        "flight_seconds_mean": 27.23033295711061,
+        "failures": {
+          "too_fast_down": 12,
+          "sliding": 201,
+          "leaning": 103,
+          "still_turning": 15,
+          "missed_pad": 76,
+          "no_fuel": 20,
+          "lost": 1
+        }
+      },
+      "fuel_saved_by_network_when_both_land": 434.1881559140171
+    }
+  }
+}
