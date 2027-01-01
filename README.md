@@ -2,7 +2,27 @@
 
 A small neural network lands a simulated 40 m rocket booster on a pad. It learned by trial and error, using reinforcement learning and backpropagation written from scratch in numpy.
 
-> I am publishing this project in parts. Still to come: trained networks and measured results, a browser viewer that flies the network live, a recorded landing.
+> I am publishing this project in parts. Still to come: a browser viewer that flies the network live, a recorded landing.
+
+## Results
+
+Share of 2,000 unseen random starts that landed. Every controller flew the same starts.
+
+| Condition | Network, first version | Network, now | Hand-written, now |
+|---|---|---|---|
+| Standard wind | 96.7% | 97.0% | 99.9% |
+| 1.5x wind, the strongest in training | 86.9% | 96.7% | 99.6% |
+| 2x wind, beyond training | 66.5% | 85.5% | 94.5% |
+| 2.5x wind, beyond training | 55.4% | 69.7% | 80.2% |
+| 3x harder push, beyond training | 80.2% | 81.8% | 84.2% |
+
+- **The hand-written controller lands more often, and more gently.** Typical touchdown in standard wind is 0.4 m/s, against 1.2 m/s for the network. The limit is 2.5 m/s.
+- **The network uses about 20% less fuel** on flights that both land.
+- **Fixing a weakness:** the first network drifted off the pad in steady wind. Feeling the push of the air, plus training in stronger wind, cut its failures in 1.5x wind from 263 to 66 per 2,000. Those two changes were made together, so their effects are not separated.
+
+Speeds, tilts, confidence ranges and causes of failure are in [results/evaluation.md](results/evaluation.md).
+
+![Training curve](results/training.svg)
 
 ## The simulation
 
@@ -45,11 +65,15 @@ You need Python 3.
 ```
 pip install -r requirements.txt
 python train.py --name wind --minutes 30
+python evaluate.py runs/wind/best.npz
+python plot_training.py wind
 python tune_baseline.py
 python -m unittest discover tests
 ```
 
 Training is timed by the clock, so a rerun will not give exactly the same network.
+
+`runs/wind/` is the current network and `runs/main/` is the first version. Training, choosing the best checkpoint, tuning and the final evaluation all use different random seeds.
 
 ## Limits
 
