@@ -1,0 +1,13 @@
+{
+  "name": "main",
+  "minutes": 30.0,
+  "seed": 0,
+  "envs": 1024,
+  "horizon": 64,
+  "epochs": 4,
+  "batch": 4096,
+  "threads": 3,
+  "gamma": 0.997,
+  "lam": 0.95,
+  "clip": 0.2
+}
