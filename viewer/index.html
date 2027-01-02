@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rocket landing, flown by a neural network</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="site" aria-label="Landing site">
+    <dl class="telemetry">
+      <div><dt>Height</dt><dd id="t-h"></dd></div>
+      <div><dt>Falling at</dt><dd id="t-vy"></dd></div>
+      <div><dt>Sideways</dt><dd id="t-vx"></dd></div>
+      <div><dt>Tilt</dt><dd id="t-tilt"></dd></div>
+      <div><dt>From pad</dt><dd id="t-x"></dd></div>
+      <div><dt>Fuel</dt><dd id="t-fuel"></dd></div>
+      <div><dt>Wind</dt><dd id="t-wind"></dd></div>
+    </dl>
+    <div class="stage">
+    <canvas id="scene" role="img" aria-label="Animated view of the rocket descending to the pad"></canvas>
+    <div class="result" id="result" role="status" hidden>
+      <strong id="result-title"></strong>
+      <span id="result-text"></span>
+    </div>
+    </div>
+    <div class="actions">
+      <button id="new" class="primary">New start</button>
+      <button id="replay">Fly it again</button>
+      <button id="pause">Pause</button>
+      <span class="gap"></span>
+      <button id="push-left" title="Left arrow key">Push left</button>
+      <button id="push-right" title="Right arrow key">Push right</button>
+      <button id="spin" title="Up arrow key">Knock the nose</button>
+    </div>
+  </section>
+
+  <aside>
+    <h1>This network is flying the rocket</h1>
+    <p class="lede">Twenty times a second it reads 13 numbers and picks a throttle and an engine angle. Nobody programmed the landing; it learned by crashing. It is not told the wind speed; it only feels the air pushing on its side.</p>
+    <canvas id="net" role="img" aria-label="Live values inside the neural network"></canvas>
+    <p class="key"><i class="pos"></i>positive <i class="neg"></i>negative. Lines show the strongest signals right now.</p>
+
+    <form id="controls" onsubmit="return false">
+      <fieldset>
+        <legend>Wind (takes effect at once)</legend>
+        <label>Steady wind <output></output><input type="range" id="wind" min="-30" max="30" step="1" data-unit="m/s"></label>
+        <label>Gusts <output></output><input type="range" id="gust" min="0" max="15" step="1" data-unit="m/s"></label>
+      </fieldset>
+      <fieldset>
+        <legend>Starting position (restarts the flight)</legend>
+        <label>Height <output></output><input type="range" id="h" min="50" max="700" step="10" data-unit="m"></label>
+        <label>From pad <output></output><input type="range" id="x" min="-200" max="200" step="5" data-unit="m"></label>
+        <label>Falling speed <output></output><input type="range" id="fall" min="0" max="80" step="1" data-unit="m/s"></label>
+        <label>Tilt <output></output><input type="range" id="tilt" min="-30" max="30" step="1" data-unit="°"></label>
+      </fieldset>
+      <fieldset>
+        <legend>View</legend>
+        <label>Speed <select id="speed"><option value="0.25">Quarter speed</option><option value="1" selected>Real time</option><option value="3">Three times</option></select></label>
+        <label class="check"><input type="checkbox" id="ghost"> Show the hand-written controller flying the same start</label>
+        <label class="check"><input type="checkbox" id="auto" checked> Start a new flight after each one</label>
+      </fieldset>
+    </form>
+    <p class="note" id="range-note"></p>
+    <p class="note" id="tally"></p>
+  </aside>
+</main>
+<script src="data.js"></script>
+<script src="sim.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
