@@ -2,7 +2,9 @@
 
 A small neural network lands a simulated 40 m rocket booster on a pad. It learned by trial and error, using reinforcement learning and backpropagation written from scratch in numpy.
 
-> I am publishing this project in parts. Still to come: a recorded landing.
+![The network landing the rocket after being pushed off course in strong wind](docs/landing.gif)
+
+*Live in the browser, in 11 m/s wind with gusts. The rocket is pushed sideways mid-flight and the network recovers. The panel shows the network's real values at each decision.*
 
 ## Try it
 
