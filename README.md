@@ -2,13 +2,15 @@
 
 A small neural network lands a simulated 40 m rocket booster on a pad. It learned by trial and error, using reinforcement learning and backpropagation written from scratch in numpy.
 
+**[Fly it live in your browser](https://prathmesh2492004.github.io/rocket-landing/)**
+
 ![The network landing the rocket after being pushed off course in strong wind](docs/landing.gif)
 
 *Live in the browser, in 11 m/s wind with gusts. The rocket is pushed sideways mid-flight and the network recovers. The panel shows the network's real values at each decision.*
 
 ## Try it
 
-Download this repository and double-click `viewer/index.html`. There is nothing to install. You can push the rocket, change the wind, move the starting point, and race the network against the hand-written controller.
+Open the [live viewer](https://prathmesh2492004.github.io/rocket-landing/), or download this repository and double-click `viewer/index.html`. There is nothing to install. You can push the rocket, change the wind, move the starting point, and race the network against the hand-written controller.
 
 ## Results
 

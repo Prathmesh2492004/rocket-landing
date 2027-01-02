@@ -42,6 +42,7 @@ label select { grid-column: 2 / -1; font: inherit; padding: 4px 6px; color: inhe
 label.check { grid-template-columns: 24px 1fr; }
 .check input { accent-color: var(--ink); width: 16px; height: 16px; margin: 0; }
 .note { margin-top: 10px; }
+.note a { color: var(--ink); }
 @media (max-width: 900px) {
   main { grid-template-columns: 1fr; height: auto; }
   .site { height: 78vh; }
