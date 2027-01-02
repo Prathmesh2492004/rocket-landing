@@ -2,7 +2,11 @@
 
 A small neural network lands a simulated 40 m rocket booster on a pad. It learned by trial and error, using reinforcement learning and backpropagation written from scratch in numpy.
 
-> I am publishing this project in parts. Still to come: a browser viewer that flies the network live, a recorded landing.
+> I am publishing this project in parts. Still to come: a recorded landing.
+
+## Try it
+
+Download this repository and double-click `viewer/index.html`. There is nothing to install. You can push the rocket, change the wind, move the starting point, and race the network against the hand-written controller.
 
 ## Results
 
@@ -67,6 +71,7 @@ pip install -r requirements.txt
 python train.py --name wind --minutes 30
 python evaluate.py runs/wind/best.npz
 python plot_training.py wind
+python export_viewer.py runs/wind/best.npz
 python tune_baseline.py
 python -m unittest discover tests
 ```
@@ -74,6 +79,10 @@ python -m unittest discover tests
 Training is timed by the clock, so a rerun will not give exactly the same network.
 
 `runs/wind/` is the current network and `runs/main/` is the first version. Training, choosing the best checkpoint, tuning and the final evaluation all use different random seeds.
+
+## Does the browser match Python?
+
+The browser has its own copy of the physics. `tests/test_parity.py` flies 120 whole flights in both and compares every step; the largest difference is about 2e-12. `tests/test_page.py` runs the page itself. Both need Node.js.
 
 ## Limits
 
